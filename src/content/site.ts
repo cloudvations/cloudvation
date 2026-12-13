@@ -57,6 +57,7 @@ export const caseStudies = [
   {
     slug: 'satellite-imaging-analysis-dask-ecs-fargate',
     industry: 'Public Sector - Federal Gov',
+    tags: ['Geospatial', 'Data & analytics', 'Proof of concept'],
     title:
       'Satellite Imaging Analysis: Basic Compositing with Dask on ECS Fargate',
     challenge:
@@ -71,6 +72,7 @@ export const caseStudies = [
   {
     slug: 'accelerated-medical-ai-research-with-cloud-native-hpc',
     industry: 'Healthcare Research',
+    tags: ['Healthcare AI', 'HPC', 'Machine learning'],
     title: 'Accelerated Medical AI Research with Cloud Native HPC',
     challenge:
       'A prominent academic research institution aimed to develop a foundational video model to establish new performance standards in medical imaging. The research team was limited by on-premise high-performance computing resources that lacked the necessary scale and GPU acceleration for complex model training, requiring a cloud-native partner to transition their AI research into a production-grade environment.',
@@ -84,6 +86,7 @@ export const caseStudies = [
   {
     slug: 'enabling-privacy-compliance-via-centralised-audit-logging',
     industry: 'Public Sector - State Gov.',
+    tags: ['Security & compliance', 'Multi-cloud', 'Data platform'],
     title: 'Enabling Privacy Compliance via Centralised Audit Logging',
     challenge:
       "A provincial ministry modernizing its multi-cloud and on-premise analytics backend faced a critical compliance gap under privacy laws: it couldn't reliably audit personal health information (PHI) handling. To satisfy regulatory requirements, the team needed a centralized solution to aggregate and expose logs across disparate environments for inspection by the provincial privacy lead.",

@@ -8,31 +8,36 @@ export default function CaseStudiesPage() {
     <>
       <Header />
       <main>
-        <section className="page-hero">
+        <section className="page-hero case-listing-hero">
           <div className="container">
             <p className="eyebrow">Case studies</p>
-            <h1>Cloud outcomes that start with the right questions.</h1>
+            <h1>Proven delivery, partner-ready.</h1>
             <p>
-              Examples of the challenges Cloudvation is built to help teams
-              solve. We’ll add approved customer stories as they become
-              available.
+              A selection of engagements our team has delivered. Client details
+              are anonymized to protect confidentiality.
             </p>
           </div>
         </section>
-        <section className="section">
+        <section className="section case-listing">
           <div className="container">
             <div className="case-grid">
-              {caseStudies.map((study, index) => (
+              {caseStudies.map((study) => (
                 <article className="case-card" key={study.title}>
-                  <span>
-                    0{index + 1} · {study.industry}
-                  </span>
-                  <h2>{study.title}</h2>
-                  <h3>The challenge</h3>
-                  <p>{study.challenge}</p>
-                  <Link className="text-link" href={`/case-studies/${study.slug}`}>
-                    Read more <span aria-hidden="true">→</span>
-                  </Link>
+                  <div className="case-card-art" aria-hidden="true">
+                    <span />
+                    <span />
+                    <span />
+                  </div>
+                  <div className="case-card-body">
+                    <div className="case-tags">
+                      {study.tags.map((tag) => <span key={tag}>{tag}</span>)}
+                    </div>
+                    <h2>{study.title}</h2>
+                    <p>{study.challenge}</p>
+                    <Link className="text-link" href={`/case-studies/${study.slug}`}>
+                      Read the case study <span aria-hidden="true">→</span>
+                    </Link>
+                  </div>
                 </article>
               ))}
             </div>

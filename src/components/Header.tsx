@@ -1,8 +1,8 @@
 'use client';
 import Link from 'next/link';
-import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { useState } from 'react';
+import CloudvationLogo from './CloudvationLogo';
 import { navItems } from '@/content/site';
 export function Header() {
   const pathname = usePathname();
@@ -16,15 +16,7 @@ export function Header() {
           onClick={() => setOpen(false)}
           style={{ display: 'inline-flex', alignItems: 'center', gap: 10 }}
         >
-          <Image
-            className="brand-logo"
-            src="/cloudvation.png"
-            alt="Cloudvation"
-            width={42}
-            height={42}
-            priority
-          />
-          <strong>Cloud<span>vation</span></strong>
+          <CloudvationLogo height={44} color="#FFFFFF" />
         </Link>
         <button
           className="menu-button"

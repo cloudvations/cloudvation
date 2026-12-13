@@ -1,56 +1,76 @@
 /*
- * Cloudvation brand theme
- * Change these values to retheme the entire site without editing page files.
+ * Cloudvation design-system theme.
+ * Semantic tokens keep the palette consistent across every page.
  */
 :root {
-  --brand-violet: #543dcc;
-  --brand-violet-dark: #3f2ea3;
-  --brand-lilac: #8c7dff;
-  --brand-ink: #15122f;
-  --brand-soft: #f1efff;
-  --brand-surface: #fbfaff;
-  --brand-muted: #625d7d;
-  --brand-border: #dedaf4;
+  --brand-ink: #172b3d;
+  --brand-navy: #043f77;
+  --brand-steel: #376a98;
+  --brand-cloud: #2563eb;
+  --brand-sky: #75b5e7;
+  --brand-ice: #eaf3ff;
+  --brand-mist: #f4f8fc;
+  --brand-slate: #51627a;
+  --brand-line: #d8e4f4;
+  --brand-white: #ffffff;
+
+  /* Primary and secondary are the default interactive color pair. */
+  --primary: var(--brand-cloud);
+  --secondary: var(--brand-steel);
 
   /* Existing semantic tokens used throughout the site. */
   --ink: var(--brand-ink);
-  --navy: var(--brand-violet-dark);
-  --blue: var(--brand-violet);
-  --sky: var(--brand-lilac);
-  --ice: var(--brand-soft);
-  --mist: var(--brand-surface);
-  --slate: var(--brand-muted);
-  --line: var(--brand-border);
+  --navy: var(--brand-navy);
+  --steel: var(--secondary);
+  --blue: var(--primary);
+  --sky: var(--brand-sky);
+  --ice: var(--brand-ice);
+  --mist: var(--brand-mist);
+  --slate: var(--brand-slate);
+  --line: var(--brand-line);
+  --white: var(--brand-white);
 }
 
-/* Palette-specific overrides for components that previously used fixed blues. */
-nav { color: var(--brand-muted); }
-.button:hover { background: var(--brand-violet-dark); }
-.text-link { color: var(--brand-violet-dark); }
-.hero {
-  background:
-    radial-gradient(circle at 83% 16%, var(--brand-lilac) 0, color-mix(in srgb, var(--brand-lilac) 23%, transparent) 16%, transparent 37%),
-    linear-gradient(135deg, #fff 0%, #fff 52%, var(--brand-soft) 100%);
+.text-link {
+  color: var(--brand-steel);
 }
 .migration-card {
-  background: linear-gradient(145deg, var(--brand-violet-dark), var(--brand-violet) 65%, var(--brand-lilac));
-  box-shadow: 0 25px 50px color-mix(in srgb, var(--brand-violet) 20%, transparent);
+  background: var(--navy);
+  box-shadow: 0 25px 50px color-mix(in srgb, var(--navy) 22%, transparent);
 }
 .migration-card .eyebrow,
 .cta-band .eyebrow,
-.site-footer h3 { color: var(--brand-lilac); }
-.service-card:hover { border-color: var(--brand-lilac); }
+.site-footer h3 {
+  color: var(--brand-steel);
+}
+.service-card:hover {
+  border-color: var(--sky);
+}
 .trust-top > p,
-.narrow { color: var(--brand-muted); }
-.timeline { border-color: var(--brand-border); }
-.timeline div { border-color: var(--brand-border); }
-.timeline p { color: var(--brand-muted); }
+.narrow {
+  color: var(--slate);
+}
+.timeline {
+  border-color: var(--line);
+}
+.timeline div {
+  border-color: var(--line);
+}
+.timeline p {
+  color: var(--slate);
+}
 .site-footer p,
-.site-footer a { color: color-mix(in srgb, #fff 72%, var(--brand-lilac)); }
-.page-hero { background: linear-gradient(135deg, #fff, var(--brand-soft)); }
+.site-footer a {
+  color: color-mix(in srgb, var(--white) 72%, var(--sky));
+}
+.page-hero {
+  background: var(--ice);
+}
 .contact-form input:not([type='checkbox']),
 .contact-form select,
-.contact-form textarea { border-color: var(--brand-border); }
+.contact-form textarea {
+  border-color: var(--line);
+}
 
 /* Auto-advancing migration-path accordion. */
 .accordion-item div[role='region'] {
@@ -59,9 +79,14 @@ nav { color: var(--brand-muted); }
   overflow: hidden;
   padding: 0 20px 0 38px;
   opacity: 0;
-  transition: grid-template-rows 280ms ease, padding 280ms ease, opacity 200ms ease;
+  transition:
+    grid-template-rows 280ms ease,
+    padding 280ms ease,
+    opacity 200ms ease;
 }
-.accordion-item div[role='region'] p { overflow: hidden; }
+.accordion-item div[role='region'] p {
+  overflow: hidden;
+}
 .accordion-item.open div[role='region'] {
   grid-template-rows: 1fr;
   padding-bottom: 17px;

@@ -6,16 +6,17 @@
 
 ## Color system
 
-| Token | Value | Use |
-| --- | --- | --- |
-| Ink | `#071A36` | Primary text, dark footer, navigation text |
-| Navy | `#0B2B5A` | Dark surfaces, large visual accents |
-| Cloud Blue | `#2563EB` | Primary CTA, active navigation, links |
-| Sky | `#38BDF8` | Gradients, highlights, secondary accents |
-| Ice | `#EAF3FF` | Section backgrounds, tinted cards |
-| Mist | `#F7FAFF` | Primary page background |
-| Slate | `#51627A` | Supporting text |
-| Line | `#D8E4F4` | Borders and dividers |
+| Token      | Value   | Use                                         |
+| ---------- | ------- | ------------------------------------------- |
+| Ink        | #172B3D | Primary text, dark footer, navigation text  |
+| Navy       | #043F77 | Primary Dark surfaces, large visual accents |
+| Steel Blue | #376A98 | Secondary                                   |
+| Sky        | #75B5E7 | Gradients, highlights, secondary accents    |
+| Ice        | #EAF3FF | Section backgrounds, tinted cards           |
+| Mist       | #F4F8FC | Primary page background                     |
+| Slate      | #51627A | Supporting text                             |
+| Line       | #D8E4F4 | Borders and dividers                        |
+| White      | #FFFFFF | Surface White                               |
 
 Primary buttons use Cloud Blue with white text. Hover darkens toward Navy; keyboard focus uses a visible Sky-blue ring. Ink on Mist and white-on-Cloud Blue are the default high-contrast text pairs. Green, amber, and red are reserved for success, warning, and error states.
 

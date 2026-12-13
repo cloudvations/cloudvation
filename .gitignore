@@ -5,3 +5,4 @@ package-lock.json
 .prettierrc
 .vscode/
 .env
+.DS_Store

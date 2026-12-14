@@ -971,7 +971,7 @@ textarea:focus-visible {
     align-items: stretch;
     gap: 0;
     padding: 12px 18px 20px;
-    background: var(--white);
+    background: var(--brand-steel);
     border-bottom: 1px solid var(--line);
   }
   nav.nav-open > a:not(.button) {

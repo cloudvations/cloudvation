@@ -25,9 +25,7 @@ export default function ContactPage() {
               <p>
                 For general enquiries, email{' '}
                 <a href="mailto:sales@cloudvation.ca">sales@cloudvation.ca</a>
-                .
               </p>
-              <p>Toronto, Canada · Global delivery</p>
             </aside>
             <div className="form-panel">
               <ContactForm />
